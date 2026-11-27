@@ -1,0 +1,29 @@
+name: Incident record
+description: Record service disruption, impact and recovery
+title: "[INCIDENT] "
+labels: ["type: incident"]
+body:
+  - type: input
+    id: detected
+    attributes:
+      label: Detected at (UTC)
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Customer and service impact
+    validations:
+      required: true
+  - type: textarea
+    id: timeline
+    attributes:
+      label: Timeline and actions
+    validations:
+      required: true
+  - type: textarea
+    id: recovery
+    attributes:
+      label: Recovery, rollback and follow-up
+    validations:
+      required: true

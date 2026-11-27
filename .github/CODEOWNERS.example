@@ -1,0 +1,4 @@
+# Copy to CODEOWNERS and replace placeholders with verified GitHub usernames.
+# /* @verified-maintainer
+# /.github/ @verified-maintainer
+# /docs/ @verified-maintainer

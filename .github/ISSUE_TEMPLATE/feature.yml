@@ -1,0 +1,29 @@
+name: Feature or change request
+description: Record a traceable requirement or engineering change
+title: "[CHANGE] "
+labels: ["type: change"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / opportunity
+      description: What user or operational need is being addressed?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome and acceptance criteria
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Initial risk
+      options: [Low, Medium, High, Critical, Not assessed]
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies, data, security and IP considerations
